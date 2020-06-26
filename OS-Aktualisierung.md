@@ -38,4 +38,4 @@ Ist bereits die letzte Version 02.09.0201 installiert, müssen die folgenden Sch
    `Wakeup: On`  
    `Capture: Memory`
 4. Im heruntergeladenen ZIP-Archiv enthaltene Datei `fx-9860GII OS Ver.2.09 Update.exe` durch Doppelklick ausführen.
-5. Dem Aktualisierungsassistenten folgen ([Fotostrecke](https://github.com/DesertCookie/casio-application-collection/blob/master/wiki/images/fotostrecke-aktualisierungsassisent.md))).
+5. Dem Aktualisierungsassistenten folgen ([Fotostrecke](https://github.com/DesertCookie/casio-application-collection/blob/master/wiki/images/fotostrecke-aktualisierungsassisent.md)).
