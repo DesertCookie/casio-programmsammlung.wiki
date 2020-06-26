@@ -1,0 +1,5 @@
+[Home](https://github.com/DesertCookie/casio-programmsammlung/wiki)  
+[Installation](https://github.com/DesertCookie/casio-programmsammlung/wiki/installation)  
+[OS-Aktualisierung](https://github.com/DesertCookie/casio-programmsammlung/wiki/os-aktualisierung)  
+[FA-124](https://github.com/DesertCookie/casio-programmsammlung/wiki/fa-124)
+[Programmalmanach](https://github.com/DesertCookie/casio-programmsammlung/wiki/programmalmanach)
